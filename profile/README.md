@@ -24,6 +24,15 @@ Desenvolvemos software para equipas comerciais gerirem clientes, planearem visit
 
 O repositório público [`.github`](https://github.com/Wave-Trade/.github) pode alojar o README do perfil da organização no GitHub.
 
+## Equipas
+
+| Equipa | Descrição | Repositórios com acesso |
+| --- | --- | --- |
+| **APP SmartPhone** | Desenvolve o Wave Trade XS para Android e iOS, onde as equipas comerciais gerem clientes e potenciais clientes, registam visitas e consultam produtos. | [`SmartPhone`](https://github.com/Wave-Trade/SmartPhone), [`Webservice`](https://github.com/Wave-Trade/Webservice), [`Unlocked`](https://github.com/Wave-Trade/Unlocked) |
+| **App Tablet** | Desenvolve a aplicação Wave Trade X para tablets, criada em .NET MAUI para apoiar o trabalho das equipas comerciais. | [`App`](https://github.com/Wave-Trade/App), [`Webservice`](https://github.com/Wave-Trade/Webservice), [`Unlocked`](https://github.com/Wave-Trade/Unlocked) |
+| **Connected** | Desenvolve o Wave Trade X Connected, que integra e sincroniza dados com os sistemas ERP Gexor, Primavera, Sage 50C, Sage X3 e Wintouch. | [`ERP-Connectors`](https://github.com/Wave-Trade/ERP-Connectors) |
+| **Portal** | Desenvolve o portal web Wave Trade X para gerir clientes, documentos, catálogos, visitas e rotas, e acompanhar a atividade comercial através de relatórios. | [`Portal`](https://github.com/Wave-Trade/Portal) |
+
 ## Tecnologias utilizadas
 
 | Área | Repositórios | Tecnologias |
@@ -32,4 +41,4 @@ O repositório público [`.github`](https://github.com/Wave-Trade/.github) pode 
 | Aplicações multiplataforma | [`SmartPhone`](https://github.com/Wave-Trade/SmartPhone), [`App`](https://github.com/Wave-Trade/App), [`Unlocked`](https://github.com/Wave-Trade/Unlocked) | C# e .NET MAUI. O Wave Trade XS destina-se a Android e iOS. |
 | Integração com ERPs | [`ERP-Connectors`](https://github.com/Wave-Trade/ERP-Connectors) | C# e .NET Framework. |
 | Licenciamento | [`Licenciador`](https://github.com/Wave-Trade/Licenciador) | C# e WPF na aplicação Windows, ASP.NET Web API na API de validação de licenças. |
-| API de integração | [`Webservice`](https://github.com/Wave-Trade/Webservice) | C# e ASP.NET. |
+| API de integração | [`Webservice`](https://github.com/Wave-Trade/Webservice) | C# e ASP.NET Web API. |
