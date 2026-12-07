@@ -1,5 +1,13 @@
 # Wave Trade X
 
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=flat-square)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square)
+![Angular](https://img.shields.io/badge/Angular-BD002E?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=flat-square)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square)
+
 Desenvolvemos software para equipas comerciais gerirem clientes, planearem visitas e acompanharem a atividade de vendas. O ecossistema Wave Trade X reúne um portal web, uma aplicação móvel e integrações com sistemas ERP.
 
 ## Repositórios
@@ -14,12 +22,14 @@ Desenvolvemos software para equipas comerciais gerirem clientes, planearem visit
 | Soluções de integração e sincronização de dados | `ERP-Connectors` | Liga o Wave Trade X - Connected aos sistemas ERP Gexor, Primavera, Sage 50C, Sage X3 e Wintouch. |
 | Licenciamento (Wave) | `Licenciador` | Gere o licenciamento do Wave Trade X. Inclui uma aplicação Windows em WPF para emitir, consultar e atualizar licenças e uma API para as validar. |
 
+O repositório público `.github` pode alojar o README do perfil da organização no GitHub.
+
 ## Tecnologias utilizadas
 
 | Área | Repositórios | Tecnologias |
 | --- | --- | --- |
 | Portal web | `Portal` | Angular e TypeScript na interface web, C# e ASP.NET Core no servidor. |
-| Aplicações multiplataforma | `SmartPhone`, `App`, `Unlocked` | C# e .NET MAUI. |
+| Aplicações multiplataforma | `SmartPhone`, `App`, `Unlocked` | C# e .NET MAUI. O Wave Trade XS destina-se a Android e iOS. |
 | Integração com ERPs | `ERP-Connectors` | C# e .NET Framework. |
 | Licenciamento | `Licenciador` | C# e WPF na aplicação Windows, ASP.NET Web API na API de validação de licenças. |
-| API de integração | `Webservice` | C# e ASP.NET Web API. |
+| API de integração | `Webservice` | C# e ASP.NET. |
