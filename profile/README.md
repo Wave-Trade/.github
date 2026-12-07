@@ -32,6 +32,7 @@ O repositório público [`.github`](https://github.com/Wave-Trade/.github) pode 
 | **App Tablet** | Desenvolve a aplicação Wave Trade X para tablets, criada em .NET MAUI para apoiar o trabalho das equipas comerciais. | [`App`](https://github.com/Wave-Trade/App), [`Webservice`](https://github.com/Wave-Trade/Webservice), [`Unlocked`](https://github.com/Wave-Trade/Unlocked) |
 | **Connected** | Desenvolve o Wave Trade X Connected, que integra e sincroniza dados com os sistemas ERP Gexor, Primavera, Sage 50C, Sage X3 e Wintouch. | [`ERP-Connectors`](https://github.com/Wave-Trade/ERP-Connectors) |
 | **Portal** | Desenvolve o portal web Wave Trade X para gerir clientes, documentos, catálogos, visitas e rotas, e acompanhar a atividade comercial através de relatórios. | [`Portal`](https://github.com/Wave-Trade/Portal) |
+| **Restrito** | Acesso restrito ao sistema de licenciamento Wave. | [`Licenciador`](https://github.com/Wave-Trade/Licenciador) |
 
 ## Tecnologias utilizadas
 
